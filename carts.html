@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link href="style.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+     href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap" 
+     rel="stylesheet" 
+    />
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="container">
+            <div class="navbar">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="">About</a>
+                <a href="">Contact</a>
+                <a href="">Account</a>
+                <a href="carts.html"
+                    ><img src="images/cart icon.png" width="30" height="30"
+                 /></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="cartsSectionsWrapper">
+        <table>
+            <tr>
+                <th>Products</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+            </tr>
+            <tr>
+                <td>
+                    <div class="cart-info">
+                        <img src="images/Red prited T-shirt.jpg"/>
+                        <div class="cart-info-details">
+                            <p>Red Printed T-Shirt</p>
+                            <small>Price: ₹50.00</small>
+                         <!--   <br />  -->
+                            <a href="">Remove</a>
+                        </div>
+                    </div>
+                </td>
+                <td><input type="number" value="1"/></td>
+                <td>₹50.00</td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="cart-info">
+                        <img src="images/HRX Sport Shoes.jpg"/>
+                        <div class="cart-info-details">
+                            <p>HRX Sports Shoes</p>
+                            <small>Price: ₹75.00</small>
+                         <!--   <br />  -->
+                            <a href="">Remove</a>
+                        </div>
+                    </div>
+                </td>
+                <td><input type="number" value="1"/></td>
+                <td>₹75.00</td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="cart-info">
+                        <img src="images/hrx gray trackpaints.webp"/>
+                        <div class="cart-info-details">
+                            <p>HRX Gray Trackpants</p>
+                            <small>Price: ₹85.00</small>
+                         <!--   <br />  -->
+                            <a href="">Remove</a>
+                        </div>
+                    </div>
+                </td>
+                <td><input type="number" value="1"/></td>
+                <td>₹85.00</td>
+            </tr>
+        </table>
+        <div class="totalPrice">
+            <table>
+                <tr>
+                    <td>Subtotal</td>
+                    <td>₹200.00</td>
+                </tr>
+                <tr>
+                    <td>Tax</td>
+                    <td>₹35.00</td>
+                </tr>
+                <tr>
+                    <td>Total</td>
+                    <td>₹235.00</td>
+                </tr>
+            </table>
+        </div>
+          <div class="totalPrice">
+              <span class="checkoutBtn">Proceed to checkout &#8594</span>
+          </div>
+    </div>
+
+    <!-- Footer Sections-->
+    <div class="footer" style="width: 1520px;  margin-left: calc(-50vw + 50%);">
+            <div class="footerInnerContainer">
+                <div class="footerColumn footerColumn1">
+                    <h3>Download Our App</h3>
+                    <p>Download App for Android and iOS mobile phone.</p>
+                    <div class="footerStoreContainer">
+                        <img src="images/App_Store.svg" alt="App Store" />
+                        <img src="images/google-play.png" alt="Google Play" />
+                    </div>
+                </div>
+               
+                <div class="footerColumn footerColumn2">
+                     <h3>Useful Links</h3>
+                     <p>Coupons</p>
+                     <p>Blog Post</p>
+                     <p>Return Policy</p>
+                     <p>Join Affiliate</p>
+                </div>
+                
+                <div class="footerColumn footerColumn3">
+                    <h3>Follow Us</h3>
+                    <p>Facebook</p>
+                    <p>Twitter</p>
+                    <p>Instagram</p>
+                    <p>Youtube</p>
+                </div>
+            </div>
+        </div>
+</body>
+</html>
